@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Bripi Stickman</title>
+  <circle cx="64" cy="24" r="12" stroke="#111" stroke-width="4" fill="none" />
+  <line x1="64" y1="36" x2="64" y2="72" stroke="#111" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="44" x2="44" y2="58" stroke="#111" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="44" x2="84" y2="58" stroke="#111" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="72" x2="48" y2="100" stroke="#111" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="72" x2="80" y2="100" stroke="#111" stroke-width="4" stroke-linecap="round" />
+</svg>

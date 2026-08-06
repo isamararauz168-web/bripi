@@ -1,0 +1,17 @@
+{
+  "name": "Bripi",
+  "short_name": "Bripi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "description": "Bripi - Aprende matemáticas de forma gamificada",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
