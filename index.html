@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bripi — To‑Do</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <img src="" alt="" aria-hidden="true" class="logo" />
+        <h1>Bripi — To‑Do</h1>
+        <p class="subtitle">Lista de tareas guardada en el navegador</p>
+      </header>
+
+      <section class="todo-input">
+        <input id="new-todo" type="text" placeholder="Añadir una tarea y pulsar Enter..." aria-label="Nueva tarea" />
+        <button id="add-btn" aria-label="Añadir tarea">Añadir</button>
+      </section>
+
+      <section>
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
+
+      <footer class="footer">
+        <div id="counts">0 tareas — 0 completadas</div>
+        <div class="footer-actions">
+          <button id="clear-completed">Borrar completadas</button>
+          <button id="clear-all">Borrar todo</button>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
